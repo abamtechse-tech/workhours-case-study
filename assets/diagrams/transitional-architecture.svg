@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title description">
+<title id="title">Migration from Apps Script to Workhours PRO</title>
+<desc id="description">The production application moved from Google Apps Script and Google Sheets to Firebase and Cloudflare Workers. The previous application remained in daily use during development and was retained as an alternative after the migration. The diagram describes the migration approach rather than a separate production architecture.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#65758b"/></marker></defs>
+<rect width="1200" height="570" rx="20" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17283c">
+<text x="600" y="46" text-anchor="middle" font-size="29" font-weight="700">Migration to Firebase and Cloudflare</text>
+<text x="600" y="74" text-anchor="middle" font-size="15" fill="#52647a">Broader functionality, architectural flexibility and improved performance</text>
+<rect x="28" y="114" width="310" height="240" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="183" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1">PREVIOUS APPLICATION</text>
+<rect x="48" y="162" width="270" height="70" rx="10" fill="#efedff" stroke="#8473c8"/>
+<text x="183" y="189" text-anchor="middle" font-size="19" font-weight="700">Google Apps Script</text>
+<text x="183" y="211" text-anchor="middle" font-size="14">Web app and business logic</text>
+<path d="M183 232 V254" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="48" y="262" width="270" height="70" rx="10" fill="#e7f5eb" stroke="#5d9c72"/>
+<text x="183" y="289" text-anchor="middle" font-size="19" font-weight="700">Google Sheets</text>
+<text x="183" y="311" text-anchor="middle" font-size="14">Business records</text>
+<path d="M346 234 H393" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="402" y="114" width="396" height="240" rx="14" fill="#edf1f6" stroke="#b8c5d3"/>
+<text x="600" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1">MIGRATION APPROACH</text>
+<text x="600" y="184" text-anchor="middle" font-size="20" font-weight="700">Prepare the new application</text>
+<text x="600" y="218" text-anchor="middle" font-size="14">Preserve existing business rules</text>
+<text x="600" y="244" text-anchor="middle" font-size="14">Migrate historical records</text>
+<text x="600" y="270" text-anchor="middle" font-size="14">Prepare employees for the transition</text>
+<text x="600" y="296" text-anchor="middle" font-size="14">Adopt the new application</text>
+<path d="M806 234 H853" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="862" y="114" width="310" height="240" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1017" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1">WORKHOURS PRO</text>
+<rect x="882" y="162" width="270" height="70" rx="10" fill="#fff7e6" stroke="#c49b4c"/>
+<text x="1017" y="189" text-anchor="middle" font-size="20" font-weight="700">Firebase</text>
+<text x="1017" y="211" text-anchor="middle" font-size="13">Hosting, identity and data</text>
+<rect x="882" y="262" width="270" height="70" rx="10" fill="#fff0e5" stroke="#cb985e"/>
+<text x="1017" y="289" text-anchor="middle" font-size="19" font-weight="700">Cloudflare Workers</text>
+<text x="1017" y="311" text-anchor="middle" font-size="14">Dedicated application backend</text>
+<rect x="28" y="389" width="1144" height="126" rx="12" fill="#edf1f6" stroke="#b8c5d3"/>
+<text x="52" y="420" font-size="17" font-weight="700">Continuity during and after the migration</text>
+<text x="52" y="448" font-size="15" fill="#405369">The previous application remained in daily use while the new application was prepared.</text>
+<text x="52" y="475" font-size="15" fill="#405369">After the transition, it was retained as an alternative operational system.</text>
+<text x="600" y="548" text-anchor="middle" font-size="12" fill="#64748b">Logical view of the migration process, not an intermediate production architecture</text>
+</g></svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">Google Apps Script architecture</title>
+<desc id="desc">The primary web application writes to Google Sheets through Apps Script. Google Forms remains an alternative registration channel. Web submissions trigger immediate Telegram notifications and a scheduled post-processing queue; form submissions use an event-driven trigger. Scheduled spreadsheet backups provide a separate copy.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#65758b"/></marker></defs>
+<rect width="1200" height="860" rx="20" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17283c">
+<text x="600" y="46" text-anchor="middle" font-size="29" font-weight="700">Google Apps Script architecture</text>
+<text x="600" y="72" text-anchor="middle" font-size="15" fill="#52647a">Primary web application and retained fallback registration channel</text>
+<rect x="50" y="104" width="510" height="96" rx="13" fill="#efedff" stroke="#8473c8" stroke-width="1.5"/>
+<text x="75" y="127" font-size="12" font-weight="700" fill="#6352a5" letter-spacing="1.2">PRIMARY CHANNEL</text>
+<text x="305" y="156" font-size="22" font-weight="700" text-anchor="middle">Web Application</text>
+<text x="305" y="180" text-anchor="middle" font-size="15">HTML / CSS / JavaScript</text>
+<rect x="640" y="104" width="510" height="96" rx="13" fill="#fff7e6" stroke="#c49b4c" stroke-width="1.5"/>
+<text x="665" y="127" font-size="12" font-weight="700" fill="#966f23" letter-spacing="1.2">PLAN B</text>
+<text x="895" y="156" font-size="22" font-weight="700" text-anchor="middle">Google Forms</text>
+<text x="895" y="180" text-anchor="middle" font-size="15">Alternative registration interface</text>
+<g fill="none" stroke="#65758b" stroke-width="2.2" marker-end="url(#arrow)"><path d="M305 200 V238"/><path d="M895 200 V238"/></g>
+<rect x="50" y="240" width="510" height="88" rx="12" fill="#fff" stroke="#a8b5c5"/>
+<text x="305" y="275" text-anchor="middle" font-size="20" font-weight="700">Apps Script API</text>
+<text x="305" y="299" text-anchor="middle" font-size="15">Process and save work / absence records</text>
+<rect x="640" y="240" width="510" height="88" rx="12" fill="#fff" stroke="#a8b5c5"/>
+<text x="895" y="275" text-anchor="middle" font-size="20" font-weight="700">Native Form Submission</text>
+<text x="895" y="299" text-anchor="middle" font-size="15">Store responses in the linked spreadsheet</text>
+<g fill="none" stroke="#65758b" stroke-width="2.2" marker-end="url(#arrow)"><path d="M305 328 V350 H450 V375"/><path d="M895 328 V350 H750 V375"/></g>
+<rect x="300" y="377" width="600" height="104" rx="13" fill="#e7f5eb" stroke="#5d9c72" stroke-width="1.5"/>
+<text x="600" y="407" text-anchor="middle" font-size="22" font-weight="700">Google Sheets</text>
+<text x="600" y="433" text-anchor="middle" font-size="16">Central records and employee worksheets</text>
+<text x="600" y="457" text-anchor="middle" font-size="14" fill="#3c6850">Shared spreadsheet-based data structure</text>
+<g fill="none" stroke="#65758b" stroke-width="2.2" marker-end="url(#arrow)"><path d="M420 481 V520 H215 V568"/><path d="M600 481 V568"/><path d="M780 481 V520 H985 V568"/></g>
+<g id="label-backgrounds" fill="#f8fafc"><rect x="161" y="535" width="108" height="20" rx="4"/><rect x="515" y="535" width="170" height="20" rx="4"/><rect x="909" y="535" width="152" height="20" rx="4"/></g>
+<text x="215" y="550" text-anchor="middle" font-size="13" fill="#52647a">Web app save</text>
+<text x="600" y="550" text-anchor="middle" font-size="13" fill="#52647a">Web app post-processing</text>
+<text x="985" y="550" text-anchor="middle" font-size="13" fill="#52647a">Form submission event</text>
+<rect x="35" y="570" width="360" height="164" rx="12" fill="#e8f4ff" stroke="#7ea7cf"/>
+<text x="215" y="606" text-anchor="middle" font-size="20" font-weight="700">Telegram</text>
+<text x="215" y="634" text-anchor="middle" font-size="15">Immediate notification</text>
+<text x="215" y="657" text-anchor="middle" font-size="14">Registration details and monthly total</text>
+<text x="215" y="707" text-anchor="middle" font-size="13" fill="#456682">Direct call, outside the queue</text>
+<rect x="420" y="570" width="360" height="164" rx="12" fill="#efedff" stroke="#8473c8"/>
+<text x="600" y="606" text-anchor="middle" font-size="20" font-weight="700">Background Queue</text>
+<text x="600" y="634" text-anchor="middle" font-size="15">Time-driven trigger</text>
+<text x="600" y="657" text-anchor="middle" font-size="14">Archive, validation, links, formatting</text>
+<text x="600" y="707" text-anchor="middle" font-size="13" fill="#6352a5">Task tracking, retry and cleanup</text>
+<rect x="805" y="570" width="360" height="164" rx="12" fill="#fff7e6" stroke="#c49b4c"/>
+<text x="985" y="606" text-anchor="middle" font-size="20" font-weight="700">Form Submit Trigger</text>
+<text x="985" y="634" text-anchor="middle" font-size="15">Calculations and validation</text>
+<text x="985" y="657" text-anchor="middle" font-size="14">Employee links and archiving</text>
+<text x="985" y="707" text-anchor="middle" font-size="13" fill="#966f23">Telegram notification</text>
+<rect x="35" y="760" width="1130" height="62" rx="11" fill="#edf1f6" stroke="#b8c5d3"/>
+<text x="600" y="785" text-anchor="middle" font-size="16" font-weight="700">Additional data protection</text>
+<text x="600" y="807" text-anchor="middle" font-size="14">Scheduled spreadsheet backups to Google Drive, introduced during later iterations</text>
+<text x="600" y="844" text-anchor="middle" font-size="12" fill="#64748b">Logical architecture of the progressively developed Apps Script stage</text>
+</g></svg>

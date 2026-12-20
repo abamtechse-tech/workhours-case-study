@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title description">
+<title id="title">Cloudflare backend integration</title>
+<desc id="description">Comparison of the previous Google Apps Script application with the dedicated Cloudflare Worker backend in the Firebase architecture. Firebase Hosting delivers the browser application, Firebase Authentication manages identity, and application API requests pass through the Worker to Firestore. The legacy application is retained with synchronization. This is a logical view of the architectural evolution rather than the complete current deployment.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#65758b"/></marker></defs>
+<rect width="1200" height="780" rx="20" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17283c">
+<text x="600" y="46" text-anchor="middle" font-size="29" font-weight="700">Cloudflare backend integration</text>
+<text x="600" y="74" text-anchor="middle" font-size="15" fill="#52647a">From Apps Script to a dedicated application backend</text>
+<rect x="28" y="104" width="336" height="600" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="48" y="135" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1">PREVIOUS APPLICATION</text>
+<rect x="48" y="180" width="296" height="142" rx="10" fill="#efedff" stroke="#8473c8"/>
+<text x="196" y="222" text-anchor="middle" font-size="21" font-weight="700">Google Apps Script</text>
+<text x="196" y="251" text-anchor="middle" font-size="15">Web application</text>
+<text x="196" y="277" text-anchor="middle" font-size="14" fill="#52647a">Frontend and business logic</text>
+<path d="M196 330 V366" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="48" y="374" width="296" height="132" rx="10" fill="#e7f5eb" stroke="#5d9c72"/>
+<text x="196" y="418" text-anchor="middle" font-size="21" font-weight="700">Google Sheets</text>
+<text x="196" y="447" text-anchor="middle" font-size="15">Spreadsheet records</text>
+<text x="196" y="473" text-anchor="middle" font-size="13" fill="#52647a">Established data storage</text>
+<text x="196" y="561" text-anchor="middle" font-size="14" font-weight="700" fill="#52647a">Previous production architecture</text>
+<text x="196" y="590" text-anchor="middle" font-size="13" fill="#64748b">Replaced by Firebase and Cloudflare</text>
+<text x="196" y="680" text-anchor="middle" font-size="12" fill="#64748b">Retained as an alternative application</text>
+<rect x="388" y="104" width="784" height="600" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="408" y="135" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1">DEDICATED BACKEND ARCHITECTURE</text>
+<rect x="408" y="160" width="420" height="78" rx="10" fill="#fff7e6" stroke="#c49b4c"/>
+<text x="618" y="190" text-anchor="middle" font-size="20" font-weight="700">Firebase Hosting</text>
+<text x="618" y="215" text-anchor="middle" font-size="14">Static application assets</text>
+<path d="M618 238 V263" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="408" y="271" width="420" height="70" rx="10" fill="#edf1f6" stroke="#a9b8cb"/>
+<text x="618" y="301" text-anchor="middle" font-size="20" font-weight="700">Browser application</text>
+<text x="618" y="324" text-anchor="middle" font-size="13">Application API client</text>
+<rect x="864" y="267" width="288" height="78" rx="10" fill="#fff7e6" stroke="#c49b4c"/>
+<text x="1008" y="298" text-anchor="middle" font-size="19" font-weight="700">Firebase Authentication</text>
+<text x="1008" y="322" text-anchor="middle" font-size="14">Identity management</text>
+<path d="M834 306 H858" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M618 347 V379" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="408" y="387" width="420" height="242" rx="12" fill="#fff0e5" stroke="#cb985e" stroke-width="1.5"/>
+<text x="618" y="420" text-anchor="middle" font-size="22" font-weight="700">Cloudflare Worker</text>
+<text x="618" y="444" text-anchor="middle" font-size="14" fill="#a45216">Dedicated application API</text>
+<g font-size="14">
+<rect x="424" y="459" width="186" height="43" rx="7" fill="#ffffff" stroke="#e1c4a8"/>
+<text x="517" y="486" text-anchor="middle">Business logic</text>
+<rect x="626" y="459" width="186" height="43" rx="7" fill="#ffffff" stroke="#e1c4a8"/>
+<text x="719" y="486" text-anchor="middle">Authorization</text>
+<rect x="424" y="514" width="186" height="43" rx="7" fill="#ffffff" stroke="#e1c4a8"/>
+<text x="517" y="541" text-anchor="middle">Data validation</text>
+<rect x="626" y="514" width="186" height="43" rx="7" fill="#ffffff" stroke="#e1c4a8"/>
+<text x="719" y="541" text-anchor="middle">Record management</text>
+<rect x="424" y="569" width="186" height="43" rx="7" fill="#ffffff" stroke="#e1c4a8"/>
+<text x="517" y="596" text-anchor="middle">Notifications</text>
+<rect x="626" y="569" width="186" height="43" rx="7" fill="#ffffff" stroke="#e1c4a8"/>
+<text x="719" y="596" text-anchor="middle">Synchronization</text>
+</g>
+<rect x="864" y="391" width="288" height="110" rx="10" fill="#fff7e6" stroke="#c49b4c"/>
+<text x="1008" y="426" text-anchor="middle" font-size="21" font-weight="700">Firestore</text>
+<text x="1008" y="452" text-anchor="middle" font-size="14">Primary business data</text>
+<text x="1008" y="477" text-anchor="middle" font-size="12" fill="#52647a">No direct browser access</text>
+<path d="M834 446 H858" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="864" y="532" width="288" height="97" rx="10" fill="#e7f5eb" stroke="#5d9c72"/>
+<text x="1008" y="562" text-anchor="middle" font-size="17" font-weight="700">Previous system</text>
+<text x="1008" y="586" text-anchor="middle" font-size="13">Apps Script and Google Sheets</text>
+<text x="1008" y="608" text-anchor="middle" font-size="12" fill="#3c6850">Retained as a fallback</text>
+<path d="M834 581 H858" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="780" y="666" text-anchor="middle" font-size="14" font-weight="700" fill="#52647a">Business logic reimplemented and extended for Firebase</text>
+<text x="780" y="687" text-anchor="middle" font-size="12" fill="#64748b">Independent frontend delivery, identity, backend processing and data storage</text>
+<text x="600" y="748" text-anchor="middle" font-size="12" fill="#64748b">Logical view of architectural evolution, not the complete current deployment</text>
+</g></svg>

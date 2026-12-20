@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+<title id="title">Firebase migration</title>
+<desc id="description">Comparison of the original Apps Script and Google Sheets application with the Firebase-based application. Firebase Hosting delivers the frontend. Firebase Authentication manages identity. The browser sends business requests to the Cloudflare Worker backend, which accesses Firestore. Historical spreadsheet records are transformed and imported through migration scripts. The original system is retained as a fallback.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#65758b"/></marker></defs>
+<rect width="1200" height="800" rx="20" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17283c">
+<text x="600" y="46" text-anchor="middle" font-size="29" font-weight="700">Firebase migration</text>
+<text x="600" y="75" text-anchor="middle" font-size="15" fill="#52647a">From spreadsheet-based reporting to structured business records</text>
+<rect x="28" y="103" width="340" height="435" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="48" y="134" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1.2">PREVIOUS SYSTEM</text>
+<rect x="48" y="159" width="300" height="112" rx="10" fill="#efedff" stroke="#8473c8" stroke-width="1.4"/>
+<text x="198" y="194" text-anchor="middle" font-size="21" font-weight="700">Google Apps Script</text>
+<text x="198" y="219" text-anchor="middle" font-size="15">Frontend and backend</text>
+<text x="198" y="244" text-anchor="middle" font-size="13" fill="#52647a">Business logic and data processing</text>
+<path d="M198 278 V311" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="48" y="319" width="300" height="129" rx="10" fill="#e7f5eb" stroke="#5d9c72" stroke-width="1.4"/>
+<text x="198" y="356" text-anchor="middle" font-size="21" font-weight="700">Google Sheets</text>
+<text x="198" y="382" text-anchor="middle" font-size="15">Spreadsheet records</text>
+<text x="198" y="407" text-anchor="middle" font-size="13" fill="#3c6850">Employee data and historical records</text>
+<text x="198" y="487" text-anchor="middle" font-size="14" font-weight="700" fill="#52647a">Retained as a fallback</text>
+<text x="198" y="507" text-anchor="middle" font-size="12" fill="#64748b">Continued synchronization</text>
+<rect x="392" y="103" width="780" height="435" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="414" y="134" font-size="12" font-weight="700" fill="#52647a" letter-spacing="1.2">NEW APPLICATION FOUNDATION</text>
+<rect x="414" y="155" width="420" height="88" rx="10" fill="#fff7e6" stroke="#c49b4c" stroke-width="1.4"/>
+<text x="624" y="187" text-anchor="middle" font-size="21" font-weight="700">Firebase Hosting</text>
+<text x="624" y="212" text-anchor="middle" font-size="14">Delivers static HTML / CSS / JavaScript</text>
+<path d="M624 243 V269" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="414" y="277" width="420" height="72" rx="10" fill="#edf1f6" stroke="#a9b8cb" stroke-width="1.4"/>
+<text x="624" y="305" text-anchor="middle" font-size="19" font-weight="700">Browser application</text>
+<text x="624" y="329" text-anchor="middle" font-size="14">Dedicated API client</text>
+<rect x="870" y="267" width="280" height="92" rx="10" fill="#fff7e6" stroke="#c49b4c" stroke-width="1.4"/>
+<text x="1010" y="300" text-anchor="middle" font-size="19" font-weight="700">Firebase Authentication</text>
+<text x="1010" y="326" text-anchor="middle" font-size="14">Identity management</text>
+<path d="M840 313 H864" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M624 355 V386" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="414" y="394" width="420" height="110" rx="10" fill="#fff0e5" stroke="#cb985e" stroke-width="1.4"/>
+<text x="624" y="429" text-anchor="middle" font-size="21" font-weight="700">Cloudflare Worker</text>
+<text x="624" y="454" text-anchor="middle" font-size="15">Backend and business operations</text>
+<text x="624" y="479" text-anchor="middle" font-size="13" fill="#52647a">Access control and request processing</text>
+<rect x="870" y="394" width="280" height="110" rx="10" fill="#fff7e6" stroke="#c49b4c" stroke-width="1.4"/>
+<text x="1010" y="427" text-anchor="middle" font-size="21" font-weight="700">Firestore</text>
+<text x="1010" y="453" text-anchor="middle" font-size="14">Structured business documents</text>
+<text x="1010" y="478" text-anchor="middle" font-size="12" fill="#52647a">No direct browser data access</text>
+<path d="M840 449 H864" stroke="#65758b" stroke-width="2" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="28" y="562" width="1144" height="181" rx="14" fill="#edf1f6" stroke="#b8c5d3"/>
+<text x="48" y="593" font-size="12" font-weight="700" letter-spacing="1.2" fill="#52647a">HISTORICAL DATA TRANSFER</text>
+<rect x="48" y="611" width="249" height="92" rx="10" fill="#e7f5eb" stroke="#5d9c72"/>
+<text x="172.5" y="648" text-anchor="middle" font-size="17" font-weight="700">Spreadsheet records</text>
+<text x="172.5" y="674" text-anchor="middle" font-size="13">Existing business history</text>
+<path d="M304 657 H345" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="353" y="611" width="494" height="92" rx="10" fill="#ffffff" stroke="#a9b8cb"/>
+<text x="600" y="639" text-anchor="middle" font-size="18" font-weight="700">Dedicated migration scripts</text>
+<text x="600" y="662" text-anchor="middle" font-size="13">Identity mapping, transformation, validation</text>
+<text x="600" y="683" text-anchor="middle" font-size="13">Duplicate prevention and controlled batch import</text>
+<path d="M855 657 H895" stroke="#65758b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="903" y="611" width="249" height="92" rx="10" fill="#fff7e6" stroke="#c49b4c"/>
+<text x="1027.5" y="648" text-anchor="middle" font-size="17" font-weight="700">Firestore documents</text>
+<text x="1027.5" y="674" text-anchor="middle" font-size="13">Records and historical archive</text>
+<text x="600" y="729" text-anchor="middle" font-size="12" fill="#52647a">New submissions were synchronized during the transition.</text>
+<text x="600" y="775" text-anchor="middle" font-size="12" fill="#64748b">Logical view of the migration stage, not the complete current production architecture</text>
+</g></svg>
